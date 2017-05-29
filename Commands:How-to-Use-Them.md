@@ -13,4 +13,4 @@ Lets you check the condition or information of an item,area or yourself. There i
 * "check inventory" --> Displays the inventory that your character currently has
 * "check stats" -->Displays the stats of you character 
 * "check body" -->Displays all equipped items 
-* "check ammo in (ranged weapon in inventory)"  --> Displays the amount of ammo in a ranged weapon you have in you \ninventory
+* "check ammo in (ranged weapon in inventory)"  --> Displays the amount of ammo in a ranged weapon you have in your inventory

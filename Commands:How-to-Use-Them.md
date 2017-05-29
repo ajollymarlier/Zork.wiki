@@ -8,9 +8,9 @@ This command just closes the Zork game. Example "Quit"
 Prints message to console with information to aid the player with their current circumstance. Example "Help"
 ## Check
 Lets you check the condition or information of an item,area or yourself. There is 6 different types of things you can check. These are all the possible types of check
-"check room" --> Displays information about the room you are currently in
-"check items in chest" --> Displays the items inside a chest as long as it is unlocked and there is a chest in the room
-"check inventory" --> Displays the inventory that your character currently has
-"check stats" -->Displays the stats of you character 
-"check body" -->Displays all equipped items 
-"check ammo in (ranged weapon in inventory)"  --> Displays the amount of ammo in a ranged weapon you have in you inventory
+* "check room" --> Displays information about the room you are currently in
+* "check items in chest" --> Displays the items inside a chest as long as it is unlocked and there is a chest in the room
+* "check inventory" --> Displays the inventory that your character currently has
+* "check stats" -->Displays the stats of you character 
+* "check body" -->Displays all equipped items 
+* "check ammo in (ranged weapon in inventory)"  --> Displays the amount of ammo in a ranged weapon you have in you \ninventory

@@ -14,3 +14,5 @@ Lets you check the condition or information of an item,area or yourself. There i
 * "check stats" -->Displays the stats of you character 
 * "check body" -->Displays all equipped items 
 * "check ammo in (ranged weapon in inventory)"  --> Displays the amount of ammo in a ranged weapon you have in your inventory
+## Grab 
+Allows you to grab 

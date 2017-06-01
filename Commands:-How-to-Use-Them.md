@@ -26,4 +26,15 @@ This allows the player to unlock doors and chests. After unlocking a door it wil
 * "unlock north with Door_Key"
 * "unlock chest with Ancient_Key"
 ## Drop
-This allows you to drop items from your inventory. Once dropped from your inventory it gets added to the room that you were currently in when you dropped it. When removing items from your inventory it allows 
+This allows you to drop items from your inventory. Once dropped from your inventory it gets added to the room that you were currently in when you dropped it. Inventory is limited so this will be useful throughout the game. 
+* "drop pistol"
+## Use
+Use is for consuming consumable items. These items permanently boost selected stats when consumed. After consumption the item is removed from the inventory permanently.
+* "use potion"
+## Equip and Unequip
+These method either equip or unequip a piece of armour. The player is only allowed to equip one of each type of armour at one time (only one piece of head armour at a time etc). This allows for the player to not stack and wear unlimited armour. If you try to equip a piece of armour that already has a piece of the same type equiped it will switch the two pieces of armour out.
+* "equip boots"
+* "unequip helmet"
+## Teleport 
+After reaching the end of the first world you gain the ability to travel to the second world (second map set). Then get to the end of this map to beat the game!
+* "teleport to jupiter" 
